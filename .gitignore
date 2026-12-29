@@ -1,0 +1,22 @@
+# Artefactos de compilación de Rust
+/target/
+**/*.rs.bk
+*.pdb
+
+# Archivos temporales de editores e IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Variables de entorno y secretos locales
+.env
+.env.*
+
+# Logs y archivos temporales
+*.log

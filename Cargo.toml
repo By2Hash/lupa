@@ -1,0 +1,10 @@
+[package]
+name = "lupa"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+walkdir = "3.1.1"
+colored = "2"
+indicatif = "0.17"
+ctrlc = "3"
